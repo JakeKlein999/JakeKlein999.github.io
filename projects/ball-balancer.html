@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0d0d">
-  <meta name="description" content="Ball balancer — Jake Klein's portfolio.">
-  <title>Ball balancer — Jake Klein</title>
+  <meta name="description" content="A vision-based ball balancing robot combining computer vision, feedback control, and inverse kinematics.">
+  <title>Ball Balancing Robot — Jake Klein</title>
   <link rel="stylesheet" href="../styles.css?v=orange">
   <link rel="stylesheet" href="../project-pages.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
+<body class="ball-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="wordmark" href="../index.html#top" aria-label="Jake Klein, home">JK<span>.</span></a>
@@ -21,60 +21,311 @@
       <a class="nav-contact" href="../index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main id="main" class="project-detail section-wrap">
-    <p class="project-crumb"><a href="../index.html#work">← All projects</a> / BALL BALANCER</p>
-    <p class="eyebrow">BALL BALANCER · ADD A CATEGORY</p>
-    <h1>Ball balancer<span class="accent-text">.</span></h1>
-    <p class="project-lede">Add a short introduction explaining what this project is and what you set out to do.</p>
-    <div class="project-chips">
-      <span class="project-chip">ADD A SKILL</span>
-      <span class="project-chip">ADD A TOOL</span>
-      <span class="project-chip">ADD A YEAR</span>
-    </div>
-    <figure class="detail-cover">
-      <img src="../assets/ball-balancer/cover.png" alt="Ball balancing project thumbnail: orange balancing platform holding a blue ball">
-      <figcaption>Ball balancer project cover.</figcaption>
-    </figure>
-    <section class="project-story" aria-labelledby="video-title">
-      <h2 id="video-title">Project videos</h2>
-      <figure>
-        <video controls preload="metadata" playsinline poster="../assets/ball-balancer/cover.png" style="width:100%;border-radius:4px">
-          <source src="../assets/ball-balancer/final-video.mp4" type="video/mp4">
-          Your browser does not support embedded video. <a href="../assets/ball-balancer/final-video.mp4">Download the video</a>.
-        </video>
-        <figcaption>Final video</figcaption>
-      </figure>
-      <figure>
-        <video controls preload="metadata" playsinline style="width:100%;border-radius:4px">
-          <source src="../assets/ball-balancer/IMG_4238.mov" type="video/quicktime">
-          Your browser may not support this video format. <a href="../assets/ball-balancer/IMG_4238.mov">Download IMG_4238.mov</a>.
-        </video>
-        <figcaption>IMG_4238.mov</figcaption>
-      </figure>
-      <figure>
-        <video controls preload="metadata" playsinline style="width:100%;border-radius:4px">
-          <source src="../assets/ball-balancer/IMG_4207.mov" type="video/quicktime">
-          Your browser may not support this video format. <a href="../assets/ball-balancer/IMG_4207.mov">Download IMG_4207.mov</a>.
-        </video>
-        <figcaption>IMG_4207.mov</figcaption>
+
+  <main id="main">
+    <section class="bb-hero section-wrap" aria-labelledby="page-title">
+      <div class="bb-hero-copy">
+        <p class="eyebrow">ROBOTICS · CONTROL SYSTEMS</p>
+        <h1 id="page-title">Ball Balancing<br>Robot<span class="accent-text">.</span></h1>
+        <p class="bb-subtitle">A vision-based robotic platform utilizing computer vision, feedback control, and inverse kinematics to dynamically balance a ball.</p>
+        <ul class="bb-tags" aria-label="Technical skills">
+          <li>Mechanical Design</li>
+          <li>Computer Vision</li>
+          <li>Control Systems</li>
+          <li>Inverse Kinematics</li>
+          <li>Python</li>
+          <li>Raspberry Pi</li>
+          <li>Fusion 360</li>
+        </ul>
+        <a class="button button-primary" href="#walkthrough">Watch Full Project Video <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="bb-hero-image">
+        <img src="../assets/ball-balancer/cover.png" alt="Orange three-legged balancing robot with a blue ball on its clear platform" width="1280" height="720" fetchpriority="high">
+        <figcaption>Three independently actuated legs support the ball-balancing platform.</figcaption>
       </figure>
     </section>
-    <dl class="project-facts">
-      <div><dt>My role</dt><dd>Add your role</dd></div>
-      <div><dt>Tools</dt><dd>Add tools or skills used</dd></div>
-      <div><dt>When</dt><dd>Add the year or timeframe</dd></div>
-    </dl>
-    <div class="project-story">
-      <section><h2>The overview</h2><p>Describe the project, the challenge, and what you wanted to achieve.</p></section>
-      <section><h2>What I did</h2><p>Explain your contribution and the decisions you made. Add photos or more paragraphs if useful.</p></section>
-      <section><h2>The outcome</h2><p>Share the result, what you learned, or a link to the finished project.</p><p class="edit-note">Edit this starter text to tell the story of your project.</p></section>
-    </div>
-    <div class="project-next"><a href="../index.html#work">← Back to all projects</a></div>
+
+    <section class="bb-section section-wrap" id="overview" aria-labelledby="overview-title">
+      <div class="bb-section-heading">
+        <p class="eyebrow">01 / SYSTEM</p>
+        <h2 id="overview-title">Project Overview<span class="accent-text">.</span></h2>
+      </div>
+      <div class="bb-overview-grid">
+        <div class="bb-copy">
+          <p>I designed and built a robotic platform capable of autonomously balancing a ball and controlling its movement across a circular surface. The system combines mechanical design, electronics, computer vision, feedback control, and inverse kinematics into a continuously operating closed-loop control system.</p>
+          <p>An overhead camera tracks the ball's position in real time using OpenCV. A feedback controller determines how the platform should tilt, while inverse kinematics translates the desired platform orientation into individual servo angles.</p>
+          <p>Beyond maintaining the ball near its target, the system can adjust that target position to guide the ball across the platform.</p>
+        </div>
+        <figure class="bb-media bb-demo">
+          <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Ball-balancing robot demonstration">
+            <source data-src="../assets/ball-balancer/ball-balancer-demo.mp4" type="video/mp4">
+          </video>
+          <figcaption>Final robot demonstration · <a href="../assets/ball-balancer/ball-balancer-demo.mp4">Open video file</a></figcaption>
+        </figure>
+      </div>
+      <figure class="bb-architecture">
+        <figcaption class="bb-figure-label">Closed-loop system architecture</figcaption>
+        <ol class="bb-flow" aria-label="Camera to computer vision to position error to feedback controller to inverse kinematics to servo motors to platform motion">
+          <li><span class="bb-flow-index">01</span>Camera</li>
+          <li><span class="bb-flow-index">02</span>OpenCV</li>
+          <li><span class="bb-flow-index">03</span>Position<br>error</li>
+          <li><span class="bb-flow-index">04</span>Feedback<br>controller</li>
+          <li><span class="bb-flow-index">05</span>Inverse<br>kinematics</li>
+          <li><span class="bb-flow-index">06</span>Servo<br>motors</li>
+          <li><span class="bb-flow-index">07</span>Platform<br>motion</li>
+        </ol>
+        <p class="bb-loop-note"><span aria-hidden="true">↶</span> The camera observes the resulting ball motion and feeds its position back into the control loop.</p>
+      </figure>
+    </section>
+
+    <section class="bb-section bb-section-alt" id="mechanical" aria-labelledby="mechanical-title">
+      <div class="section-wrap">
+        <div class="bb-section-heading">
+          <p class="eyebrow">02 / MECHANISM</p>
+          <h2 id="mechanical-title">Mechanical Design &amp; CAD<span class="accent-text">.</span></h2>
+        </div>
+        <div class="bb-split">
+          <div class="bb-copy">
+            <p>I designed the mechanical system in Autodesk Fusion 360 around a three-legged parallel manipulator. Balancing requires two rotational axes; the third independently actuated leg adds platform height as a controllable degree of freedom in the kinematic model.</p>
+            <p>Each leg uses a DS3218 digital servo connected to the platform by a linkage. The three legs are arranged symmetrically, with attachment points 120 degrees apart.</p>
+            <p>I prioritized modularity so components can be redesigned, reprinted, or replaced without rebuilding the entire robot. The assembly combines 3D-printed parts, bearings, heat-set threaded inserts, and a circular acrylic platform. I positioned the overhead camera mount to keep the entire balancing surface within view.</p>
+          </div>
+          <figure class="bb-diagram-card">
+            <svg class="bb-kinematic-sketch" viewBox="0 0 520 360" role="img" aria-labelledby="tripod-title tripod-desc">
+              <title id="tripod-title">Three-legged platform layout</title>
+              <desc id="tripod-desc">A top-view schematic showing three evenly spaced platform joints, each connected to a servo leg at 120-degree intervals.</desc>
+              <circle cx="260" cy="170" r="108" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 7"/>
+              <circle cx="260" cy="170" r="76" fill="#ff782e18" stroke="#ff782e" stroke-width="3"/>
+              <path d="M260 170 L260 62 M260 170 L353 224 M260 170 L167 224" stroke="#ff782e" stroke-width="2" stroke-dasharray="5 6"/>
+              <path d="M260 62 L260 21 M353 224 L389 245 M167 224 L131 245" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="260" cy="62" r="7" fill="#ff782e"/><circle cx="353" cy="224" r="7" fill="#ff782e"/><circle cx="167" cy="224" r="7" fill="#ff782e"/>
+              <rect x="241" y="12" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e"/>
+              <rect x="380" y="236" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e" transform="rotate(30 399 246)"/>
+              <rect x="102" y="236" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e" transform="rotate(-30 121 246)"/>
+              <circle cx="260" cy="170" r="5" fill="#f3f0ed"/>
+              <text x="260" y="292" text-anchor="middle">120° symmetry · conceptual top view</text>
+              <text x="260" y="315" text-anchor="middle">3 servo-driven linkages support the platform</text>
+            </svg>
+            <figcaption>Conceptual layout of the three independently actuated legs, arranged at 120-degree intervals.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bb-section section-wrap" id="electronics" aria-labelledby="electronics-title">
+      <div class="bb-section-heading">
+        <p class="eyebrow">03 / HARDWARE</p>
+        <h2 id="electronics-title">Electronics &amp; System Integration<span class="accent-text">.</span></h2>
+      </div>
+      <div class="bb-split bb-electronics-intro">
+        <div class="bb-copy">
+          <p>A Raspberry Pi 3B handles image processing, feedback control, and inverse kinematics. A 5-megapixel OV5647 camera provides visual feedback, while three high-torque digital servos independently actuate the linkages.</p>
+          <p>The electrical system starts with a 24 V supply and uses dedicated step-down regulators for the Raspberry Pi and servo motors. I designed the base to house the electrical components and routed the camera ribbon cable through the structure for a compact assembly.</p>
+        </div>
+        <div class="bb-power-card" role="img" aria-label="Power distribution diagram: 24 volt supply feeds separate regulators for the Raspberry Pi and three servos">
+          <p class="bb-figure-label">Power distribution</p>
+          <div class="bb-power-source">24 V · 10 A supply</div>
+          <div class="bb-power-branches" aria-hidden="true"><span></span><span></span></div>
+          <div class="bb-power-loads">
+            <div><strong>5 V regulator</strong><span>Raspberry Pi 3B</span></div>
+            <div><strong>6 V · 10 A regulator</strong><span>3 × DS3218 servos</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-hardware-grid">
+        <figure class="bb-media bb-wiring">
+          <a href="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" target="_blank" rel="noopener" aria-label="Open wiring diagram at full size">
+            <img src="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" alt="Wiring diagram showing the ball-balancing platform's power distribution and component connections" width="1584" height="1052" loading="lazy">
+          </a>
+          <figcaption>Wiring diagram illustrating power distribution and component connections · <a href="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" target="_blank" rel="noopener">Enlarge diagram ↗</a></figcaption>
+        </figure>
+        <div class="bb-spec-card">
+          <p class="bb-figure-label">Hardware specifications</p>
+          <table class="bb-specs">
+            <tbody>
+              <tr><th scope="row">Microcomputer</th><td>Raspberry Pi 3B</td></tr>
+              <tr><th scope="row">Camera</th><td>OV5647 · 5 MP</td></tr>
+              <tr><th scope="row">Actuators</th><td>3 × DS3218 digital servos</td></tr>
+              <tr><th scope="row">Power supply</th><td>24 V · 10 A</td></tr>
+              <tr><th scope="row">Servo regulator</th><td>6 V · 10 A</td></tr>
+              <tr><th scope="row">Platform</th><td>6-inch acrylic disk</td></tr>
+              <tr><th scope="row">Manufacturing</th><td>3D printing</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bb-section bb-section-alt" id="vision" aria-labelledby="vision-title">
+      <div class="section-wrap">
+        <div class="bb-section-heading">
+          <p class="eyebrow">04 / PERCEPTION</p>
+          <h2 id="vision-title">Real-Time Ball Tracking<span class="accent-text">.</span></h2>
+        </div>
+        <div class="bb-vision-grid">
+          <figure class="bb-media bb-vision-video">
+            <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="OpenCV ball tracking visualization">
+              <source data-src="../assets/ball-balancer/Open_CV.mp4" type="video/mp4">
+            </video>
+            <figcaption>Real-time OpenCV visualization of the ball detection algorithm · <a href="../assets/ball-balancer/Open_CV.mp4">Open video file</a></figcaption>
+          </figure>
+          <div class="bb-copy">
+            <p>I developed a Python and OpenCV pipeline to estimate the ball's position from the overhead camera.</p>
+            <p>The algorithm converts each frame to HSV color space and filters for the ball's color. It finds contours in the filtered image, rejects small or irregular shapes, and selects the largest remaining contour. A minimum enclosing circle around that contour provides the ball's center coordinates for the controller.</p>
+            <p>This detection process repeats continuously, giving the robot fresh position feedback as the ball moves.</p>
+          </div>
+        </div>
+        <ol class="bb-process" aria-label="Image processing pipeline">
+          <li><span>01</span>Capture<br>camera frame</li>
+          <li><span>02</span>Filter<br>by color</li>
+          <li><span>03</span>Find<br>contours</li>
+          <li><span>04</span>Select largest<br>valid contour</li>
+          <li><span>05</span>Calculate<br>ball coordinates</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bb-section section-wrap" id="control" aria-labelledby="control-title">
+      <div class="bb-section-heading">
+        <p class="eyebrow">05 / CONTROL</p>
+        <h2 id="control-title">Feedback Control &amp; PID<span class="accent-text">.</span></h2>
+      </div>
+      <div class="bb-control-grid">
+        <div class="bb-copy">
+          <p>Detecting the ball is only the first step. The robot must orient the platform to move the ball toward its target without excessive oscillation or overshoot.</p>
+          <p>I calculate positional error independently along the X and Y axes, then use a feedback controller to determine the desired platform normal. In the checked-in controller, proportional and derivative terms respond to position error and its rate of change; a bounded integral term accumulates persistent error to compensate for bias.</p>
+          <p>The implementation clamps the accumulated integral and limits the commanded tilt. The source code sets <code>K<sub>p</sub> = 0.007</code>, <code>K<sub>i</sub> = 0.00008</code>, and <code>K<sub>d</sub> = 0.012</code>.</p>
+        </div>
+        <div class="bb-equation-card">
+          <p class="bb-figure-label">PID control law</p>
+          <p class="bb-equation" aria-label="u of t equals K p times e of t plus K i times the integral from zero to t of e of tau d tau plus K d times the derivative of e of t">u(t) = K<sub>p</sub>e(t) + K<sub>i</sub>∫<sub>0</sub><sup>t</sup>e(τ)dτ + K<sub>d</sub><span class="bb-derivative">de(t)<br>─────<br>dt</span></p>
+          <div class="bb-pid-terms">
+            <p><strong>Proportional (P)</strong><span>Corrects positional error.</span></p>
+            <p><strong>Integral (I)</strong><span>Compensates for accumulated error.</span></p>
+            <p><strong>Derivative (D)</strong><span>Reduces overshoot by responding to changes in error.</span></p>
+          </div>
+        </div>
+      </div>
+      <p class="bb-control-conclusion">Tuning the controller required experimentation with different gain values to balance responsiveness and stability.</p>
+    </section>
+
+    <section class="bb-section bb-section-alt" id="kinematics" aria-labelledby="kinematics-title">
+      <div class="section-wrap">
+        <div class="bb-section-heading">
+          <p class="eyebrow">06 / APPLIED MATHEMATICS</p>
+          <h2 id="kinematics-title">Inverse Kinematics<span class="accent-text">.</span></h2>
+        </div>
+        <div class="bb-kinematics-grid">
+          <div class="bb-copy">
+            <p>One of the most technically challenging parts of this project was converting the desired platform orientation into three individual servo angles.</p>
+            <p>I represent the platform's three attachment points as vectors arranged symmetrically around its center. The desired orientation defines a rotation matrix; applying it transforms each point into the position the corresponding linkage must reach. A height translation is then applied before solving each leg's linkage geometry.</p>
+            <p>From the transformed coordinates, I use trigonometric relationships and the known linkage geometry to work backward to each servo angle. This is how an abstract platform orientation becomes three actuator commands.</p>
+          </div>
+          <div class="bb-math-card">
+            <p class="bb-figure-label">Transform platform attachment points</p>
+            <p class="bb-equation bb-equation-large">p′<sub>i</sub> = R p<sub>i</sub> + t</p>
+            <ul class="bb-symbols">
+              <li><strong>p<sub>i</sub></strong> Original platform attachment point</li>
+              <li><strong>R</strong> Rotation matrix for the desired orientation</li>
+              <li><strong>t</strong> Platform translation</li>
+              <li><strong>p′<sub>i</sub></strong> Transformed attachment point</li>
+            </ul>
+            <div class="bb-math-divider"></div>
+            <p class="bb-figure-label">Map the desired platform normal to the servos</p>
+            <p class="bb-equation bb-equation-large">f(n<sub>x</sub>, n<sub>y</sub>, n<sub>z</sub>, h) → (θ<sub>A</sub>, θ<sub>B</sub>, θ<sub>C</sub>)</p>
+            <p class="bb-math-caption">Desired platform normal and height become three actuator angles.</p>
+          </div>
+        </div>
+        <figure class="bb-math-figure">
+          <svg viewBox="0 0 760 260" role="img" aria-labelledby="vector-title vector-desc">
+            <title id="vector-title">Platform point transformation by a rotation matrix</title>
+            <desc id="vector-desc">A platform attachment point vector is rotated and translated to a new position, then connected to a servo linkage.</desc>
+            <path d="M100 165 L280 165 L280 50 Z" fill="none" stroke="#f3f0ed66" stroke-width="2"/>
+            <path d="M100 165 L280 50" stroke="#ff782e" stroke-width="3"/>
+            <path d="M280 50 L540 80 L540 205 Z" fill="#ff782e12" stroke="#ff782e" stroke-width="2"/>
+            <path d="M100 165 C260 210 375 208 540 205" fill="none" stroke="#aaa39e" stroke-width="2" stroke-dasharray="7 7"/>
+            <path d="M540 205 L630 225" stroke="#f3f0ed" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="100" cy="165" r="7" fill="#ff782e"/><circle cx="540" cy="205" r="7" fill="#ff782e"/>
+            <text x="102" y="145">pᵢ</text><text x="542" y="185">p′ᵢ</text>
+            <text x="190" y="105" fill="#ff782e">R</text><text x="335" y="230">t</text>
+            <text x="630" y="248" text-anchor="middle">linkage</text>
+            <text x="380" y="28" text-anchor="middle">Rotate and translate each platform joint, then solve its leg geometry</text>
+          </svg>
+          <figcaption>Conceptual view of the point transformation used in the inverse-kinematics calculation.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="bb-section section-wrap" id="results" aria-labelledby="results-title">
+      <div class="bb-section-heading">
+        <p class="eyebrow">07 / OUTCOME</p>
+        <h2 id="results-title">Final Results<span class="accent-text">.</span></h2>
+      </div>
+      <div class="bb-results">
+        <p>The completed robot brings mechanical hardware, computer vision, feedback control, and inverse kinematics together in one continuously operating system.</p>
+        <p>By tracking the ball and adjusting the platform orientation, I can balance it near a target position. The control loop accepts a changeable setpoint to guide the ball toward different regions of the platform.</p>
+        <p>Building this system strengthened my understanding of closed-loop control, three-dimensional geometry, mechanical prototyping, and integrating software with physical hardware.</p>
+      </div>
+    </section>
+
+    <section class="bb-video-section" id="walkthrough" aria-labelledby="walkthrough-title">
+      <div class="section-wrap">
+        <div class="bb-section-heading">
+          <p class="eyebrow">08 / PROJECT WALKTHROUGH</p>
+          <h2 id="walkthrough-title">Behind the Build<span class="accent-text">.</span></h2>
+          <p class="bb-walkthrough-description">Watch my complete project walkthrough, covering the mechanical design, assembly, electronics, computer vision, control theory, inverse kinematics, and final demonstration.</p>
+        </div>
+        <div class="bb-youtube">
+          <iframe src="https://www.youtube-nocookie.com/embed/gqIzf0CIMME" title="Ball Balancing Robot project walkthrough by Jake Klein" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="bb-section section-wrap" id="skills" aria-labelledby="skills-title">
+      <div class="bb-section-heading">
+        <p class="eyebrow">09 / ENGINEERING TOOLKIT</p>
+        <h2 id="skills-title">Technical Skills<span class="accent-text">.</span></h2>
+      </div>
+      <div class="bb-skills-grid">
+        <article><h3>Mechanical Engineering</h3><ul><li>Parametric CAD</li><li>Parallel manipulators</li><li>Rapid prototyping</li><li>Design for modularity</li></ul></article>
+        <article><h3>Electrical Engineering</h3><ul><li>Power distribution</li><li>Voltage regulation</li><li>Sensor and actuator integration</li></ul></article>
+        <article><h3>Software Engineering</h3><ul><li>Python</li><li>OpenCV</li><li>Real-time image processing</li><li>Hardware control</li></ul></article>
+        <article><h3>Mathematics &amp; Control Theory</h3><ul><li>Closed-loop feedback control</li><li>PID tuning</li><li>Rotation matrices</li><li>3D vector geometry</li><li>Inverse kinematics</li></ul></article>
+      </div>
+      <p class="bb-reference">Technical reference: <a href="https://github.com/aaedmusa/Ball-Balancing-Robot" target="_blank" rel="noopener">Aaed Musa's Ball-Balancing-Robot documentation ↗</a>.</p>
+      <div class="bb-back"><a href="../index.html#work">← Back to all projects</a></div>
+    </section>
   </main>
+
   <footer class="site-footer section-wrap">
     <a class="wordmark" href="../index.html#top">JK<span>.</span></a>
     <p>Made with care by Jake Klein · <span id="year">2026</span></p>
     <a class="footer-top" href="#main">Back to top ↑</a>
   </footer>
+  <script>
+    (() => {
+      const videos = document.querySelectorAll('.bb-lazy-video');
+      const loadVideo = (video) => {
+        video.querySelectorAll('source[data-src]').forEach((source) => {
+          source.src = source.dataset.src;
+          source.removeAttribute('data-src');
+        });
+        video.load();
+      };
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              loadVideo(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '200px 0px' });
+        videos.forEach((video) => observer.observe(video));
+      } else {
+        videos.forEach(loadVideo);
+      }
+    })();
+  </script>
 </body>
 </html>

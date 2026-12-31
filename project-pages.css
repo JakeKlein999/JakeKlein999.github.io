@@ -30,3 +30,145 @@
   .project-facts { grid-template-columns: 1fr; gap: 18px; }
   .project-story { margin-top: 48px; }
 }
+
+/* Ball Balancing Robot case study */
+.ball-page { overflow-x: hidden; }
+.bb-hero { min-height: 650px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(35px, 6vw, 82px); padding-top: 76px; padding-bottom: 88px; }
+.bb-hero-copy { min-width: 0; }
+.bb-hero .eyebrow, .bb-section .eyebrow, .bb-video-section .eyebrow { margin-bottom: 15px; }
+.bb-hero h1 { margin-bottom: 22px; font-size: clamp(3.25rem, 5vw, 5rem); }
+.bb-subtitle { max-width: 620px; margin-bottom: 24px; color: var(--muted); font-size: clamp(.96rem, 1.5vw, 1.1rem); line-height: 1.8; }
+.bb-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+.bb-tags li { padding: 7px 10px; border: 1px solid var(--line); border-radius: 2px; color: #d4d0cd; font: .61rem var(--mono); }
+.bb-hero-image { min-width: 0; margin: 0; }
+.bb-hero-image img { width: 100%; height: auto; display: block; border-radius: 5px; box-shadow: 0 25px 85px #0008; }
+.bb-hero-image figcaption, .bb-media figcaption, .bb-diagram-card figcaption, .bb-math-figure figcaption { margin-top: 11px; color: #938c85; font-size: .7rem; line-height: 1.6; }
+.bb-section { padding-top: 92px; padding-bottom: 98px; border-top: 1px solid var(--line); }
+.bb-section-alt { background: var(--surface); }
+.bb-section-alt > .section-wrap { padding-top: 92px; padding-bottom: 98px; }
+.bb-section-heading { margin-bottom: 40px; }
+.bb-section-heading h2 { font-size: clamp(2.25rem, 4.5vw, 3.65rem); }
+.bb-section-heading .bb-walkthrough-description { max-width: 680px; margin: 19px 0 0; color: var(--muted); font-size: .9rem; line-height: 1.8; }
+.bb-overview-grid, .bb-split, .bb-vision-grid, .bb-control-grid, .bb-kinematics-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(30px, 5vw, 70px); }
+.bb-copy { min-width: 0; }
+.bb-copy p, .bb-results p { margin-bottom: 17px; color: #c4bdb7; font-size: .89rem; line-height: 1.9; }
+.bb-copy p:last-child, .bb-results p:last-child { margin-bottom: 0; }
+.bb-copy code { color: #ffad7c; font: .78rem var(--mono); white-space: nowrap; }
+.bb-media { min-width: 0; margin: 0; }
+.bb-media video { width: 100%; height: auto; display: block; aspect-ratio: auto 16 / 9; border: 1px solid var(--line); border-radius: 4px; background: #080808; object-fit: contain; }
+.bb-media figcaption a { color: var(--accent); }
+.bb-media figcaption a:hover, .bb-back a:hover { color: #ffad7c; }
+.bb-architecture { margin: 66px 0 0; padding: 26px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
+.bb-figure-label { margin: 0 0 17px; color: #aaa39e; font: .61rem var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+.bb-flow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.bb-flow li { min-height: 91px; position: relative; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 12px; border: 1px solid #ffffff1c; border-radius: 3px; color: #f3f0ed; font-size: .75rem; line-height: 1.35; }
+.bb-flow li:not(:last-child)::after { position: absolute; top: 50%; right: -12px; z-index: 1; color: var(--accent); content: "›"; font-size: 1.2rem; transform: translate(50%, -50%); }
+.bb-flow-index { color: var(--accent); font: .55rem var(--mono); }
+.bb-loop-note { margin: 22px 0 0; color: var(--muted); font-size: .73rem; line-height: 1.7; }
+.bb-loop-note span { margin-right: 8px; color: var(--accent); font-size: 1.1rem; }
+.bb-diagram-card, .bb-power-card, .bb-spec-card, .bb-equation-card, .bb-math-card { min-width: 0; padding: 25px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
+.bb-kinematic-sketch { width: 100%; height: auto; display: block; color: #d4d0cd; }
+.bb-kinematic-sketch text, .bb-math-figure text { fill: currentColor; font: 12px var(--mono); }
+.bb-electronics-intro { margin-bottom: 44px; }
+.bb-power-card { text-align: center; }
+.bb-power-source { width: fit-content; margin: 0 auto; padding: 12px 17px; border: 1px solid #ff782e99; border-radius: 3px; background: #ff782e12; color: #ffad7c; font: .78rem var(--mono); }
+.bb-power-branches { width: 66%; height: 38px; position: relative; margin: 0 auto; border-top: 1px solid #ff782e77; }
+.bb-power-branches::before { width: 1px; height: 19px; position: absolute; top: -1px; left: 50%; background: #ff782e77; content: ""; }
+.bb-power-branches span { width: 1px; height: 19px; position: absolute; top: 18px; background: #ff782e77; }
+.bb-power-branches span:first-child { left: 0; }.bb-power-branches span:last-child { right: 0; }
+.bb-power-loads { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.bb-power-loads div { display: flex; flex-direction: column; gap: 7px; padding: 12px 8px; border: 1px solid var(--line); border-radius: 3px; }
+.bb-power-loads strong { color: #f3f0ed; font: 600 .68rem var(--mono); }
+.bb-power-loads span { color: var(--muted); font-size: .68rem; }
+.bb-hardware-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 28px; }
+.bb-wiring a { display: block; overflow: hidden; border-radius: 4px; }
+.bb-wiring img { width: 100%; height: auto; display: block; transition: transform .25s ease; }
+.bb-wiring a:hover img { transform: scale(1.025); }
+.bb-spec-card { height: 100%; }
+.bb-specs { width: 100%; border-collapse: collapse; text-align: left; }
+.bb-specs th, .bb-specs td { padding: 10px 5px; border-top: 1px solid var(--line); font-size: .72rem; line-height: 1.5; vertical-align: top; }
+.bb-specs th { width: 48%; color: #aaa39e; font-weight: 500; }
+.bb-specs td { color: #f3f0ed; }
+.bb-vision-grid { align-items: start; }
+.bb-process { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 38px 0 0; padding: 0; list-style: none; }
+.bb-process li { min-height: 94px; padding: 14px; border-top: 1px solid #ff782e88; background: #11100f; color: #e8e3df; font-size: .73rem; line-height: 1.55; }
+.bb-process li span { display: block; margin-bottom: 9px; color: var(--accent); font: .57rem var(--mono); }
+.bb-control-grid { align-items: start; }
+.bb-equation-card { padding: 30px; }
+.bb-equation { margin: 20px 0 25px; color: #fff5ee; font: 500 clamp(1.05rem, 2vw, 1.5rem) var(--mono); line-height: 2.2; text-align: center; }
+.bb-equation sub, .bb-equation sup { font-size: .62em; }
+.bb-derivative { display: inline-block; margin-left: 3px; font-size: .75em; line-height: 1.05; vertical-align: middle; }
+.bb-pid-terms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.bb-pid-terms p { min-width: 0; margin: 0; padding: 13px 10px; border: 1px solid var(--line); border-radius: 3px; }
+.bb-pid-terms strong, .bb-pid-terms span { display: block; }
+.bb-pid-terms strong { margin-bottom: 7px; color: var(--accent); font-size: .68rem; }
+.bb-pid-terms span { color: var(--muted); font-size: .65rem; line-height: 1.55; }
+.bb-control-conclusion { max-width: 750px; margin: 28px 0 0; padding-left: 18px; border-left: 2px solid var(--accent); color: var(--muted); font-size: .83rem; line-height: 1.8; }
+.bb-kinematics-grid { align-items: start; }
+.bb-math-card { padding: 28px; }
+.bb-equation-large { margin: 14px 0 20px; font-size: clamp(1rem, 2vw, 1.5rem); }
+.bb-symbols { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bb-symbols li { color: var(--muted); font-size: .72rem; line-height: 1.5; }
+.bb-symbols strong { display: inline-block; min-width: 48px; color: #ffad7c; font: 500 .78rem var(--mono); }
+.bb-math-divider { height: 1px; margin: 24px 0; background: var(--line); }
+.bb-math-caption { margin: 0; color: var(--muted); font-size: .7rem; line-height: 1.6; }
+.bb-math-figure { margin: 34px 0 0; padding: 25px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
+.bb-math-figure svg { width: min(100%, 760px); height: auto; display: block; margin: 0 auto; color: #d4d0cd; }
+.bb-math-figure svg path:nth-of-type(2) { stroke: var(--accent); }
+.bb-results { max-width: 820px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 36px; }
+.bb-results p:first-child { grid-column: 1 / -1; color: var(--text); font-size: 1rem; }
+.bb-results p { font-size: .84rem; }
+.bb-video-section { padding: 96px 0; border-top: 1px solid var(--line); background: #11100f; }
+.bb-youtube { overflow: hidden; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 4px; background: #080808; }
+.bb-youtube iframe { width: 100%; height: 100%; display: block; border: 0; }
+.bb-skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.bb-skills-grid article { min-width: 0; padding: 20px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); }
+.bb-skills-grid h3 { min-height: 42px; margin-bottom: 15px; font-size: .84rem; line-height: 1.45; }
+.bb-skills-grid ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.bb-skills-grid li { color: var(--muted); font-size: .7rem; line-height: 1.5; }
+.bb-skills-grid li::before { margin-right: 8px; color: var(--accent); content: "↳"; }
+.bb-reference { margin: 32px 0 0; color: #8f8982; font-size: .69rem; }
+.bb-reference a { color: #c7cbc1; }
+.bb-reference a:hover { color: var(--accent); }
+.bb-back { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--line); }
+.bb-back a { color: var(--accent); font-size: .83rem; }
+
+@media (max-width: 900px) {
+  .bb-hero { min-height: 560px; gap: 34px; }
+  .bb-flow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bb-flow li:not(:last-child)::after { display: none; }
+  .bb-skills-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 760px) {
+  .bb-hero { min-height: 0; grid-template-columns: 1fr; gap: 35px; padding-top: 62px; padding-bottom: 70px; }
+  .bb-hero h1 { font-size: clamp(3.25rem, 12vw, 4.8rem); }
+  .bb-hero-image { grid-row: 1; }
+  .bb-hero-copy { grid-row: 2; }
+  .bb-section, .bb-section-alt > .section-wrap { padding-top: 68px; padding-bottom: 72px; }
+  .bb-section-heading { margin-bottom: 29px; }
+  .bb-overview-grid, .bb-split, .bb-vision-grid, .bb-control-grid, .bb-kinematics-grid { grid-template-columns: 1fr; gap: 28px; }
+  .bb-architecture { margin-top: 42px; padding: 18px; }
+  .bb-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .bb-flow li { min-height: 74px; }
+  .bb-loop-note { font-size: .69rem; }
+  .bb-hardware-grid { grid-template-columns: 1fr; gap: 24px; }
+  .bb-process { grid-template-columns: repeat(2, 1fr); }
+  .bb-process li:last-child { grid-column: 1 / -1; }
+  .bb-pid-terms { grid-template-columns: 1fr; }
+  .bb-pid-terms p { display: grid; grid-template-columns: .7fr 1fr; gap: 10px; align-items: center; }
+  .bb-pid-terms strong { margin: 0; }
+  .bb-results { grid-template-columns: 1fr; gap: 0; }
+  .bb-results p:first-child { grid-column: auto; }
+  .bb-video-section { padding: 68px 0; }
+  .bb-skills-grid h3 { min-height: 0; }
+}
+@media (max-width: 460px) {
+  .bb-hero-image figcaption { font-size: .64rem; }
+  .bb-diagram-card, .bb-power-card, .bb-spec-card, .bb-equation-card, .bb-math-card, .bb-math-figure { padding: 17px; }
+  .bb-power-loads { gap: 8px; }
+  .bb-power-loads strong, .bb-power-loads span { font-size: .6rem; }
+  .bb-flow li { padding: 10px; font-size: .69rem; }
+  .bb-skills-grid { grid-template-columns: 1fr; }
+  .bb-equation { font-size: 1rem; }
+  .bb-math-figure text { font-size: 10px; }
+}
