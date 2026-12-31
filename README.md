@@ -22,7 +22,7 @@ The homepage lists seven projects, each linked to its own descriptive page:
 - Edit that project's named detail page to add the introduction, role, tools, timeframe, overview, process, and outcome.
 - Each project has its own folder under `assets/`, such as `assets/ball-balancer/`. Replace `cover.svg` in that folder with your project cover image, and update the matching image path in the homepage and project detail page if you use a different filename.
 - Add additional project photos in that same project's folder to keep everything organized.
-- Ball balancer media: `assets/ball-balancer/cover.png` is the homepage and detail-page cover; `assets/ball-balancer/final-video.mp4` is embedded on its detail page.
+- Ball balancer media: `assets/ball-balancer/cover.png` is the homepage and detail-page cover; `assets/ball-balancer/final-video.mp4`, `IMG_4238.mov`, and `IMG_4207.mov` are embedded on its detail page.
 - To add more projects, copy a detail page, add a card in `index.html`, and add a matching project folder and cover image.
 
 For best results, use clear JPG, PNG, or WebP photos with a landscape crop. The site uses plain HTML, CSS, and JavaScript, so there is no build step. Changes on `main` publish through GitHub Pages.
