@@ -1,0 +1,32 @@
+.project-card { display: block; color: inherit; }
+.project-card:hover .project-info h3 { color: var(--accent); }
+.project-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+.project-image { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .35s ease; }
+.project-card:hover .project-image { transform: scale(1.025); }
+.project-crumb { margin: 0 0 35px; color: var(--muted); font: .67rem var(--mono); letter-spacing: .08em; }
+.project-crumb a:hover { color: var(--accent); }
+.project-detail { padding-top: 68px; padding-bottom: 100px; }
+.project-detail .eyebrow { margin-bottom: 15px; }
+.project-detail h1 { max-width: 900px; margin-bottom: 20px; font-size: clamp(3rem, 7vw, 5.8rem); }
+.project-lede { max-width: 650px; margin-bottom: 30px; color: var(--muted); font-size: 1rem; line-height: 1.8; }
+.project-chips { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 45px; }
+.project-chip { padding: 8px 11px; border: 1px solid var(--line); border-radius: 2px; color: #c7cbc1; font: .59rem var(--mono); letter-spacing: .06em; }
+.detail-cover { margin: 0 0 42px; }
+.detail-cover img { width: 100%; max-height: 630px; display: block; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+.detail-cover figcaption { margin-top: 10px; color: #858a80; font-size: .68rem; }
+.project-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.project-facts dt { margin-bottom: 8px; color: #858a80; font: .58rem var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+.project-facts dd { margin: 0; font-size: .83rem; }
+.project-story { max-width: 760px; margin: 68px auto 0; }
+.project-story section + section { margin-top: 45px; }
+.project-story h2 { margin-bottom: 15px; font-size: 1.55rem; }
+.project-story p { color: var(--muted); font-size: .9rem; line-height: 1.9; }
+.project-story .edit-note { padding: 16px 18px; border-left: 2px solid var(--accent); background: var(--surface); font-size: .78rem; }
+.project-next { margin-top: 75px; padding-top: 25px; border-top: 1px solid var(--line); }
+.project-next a { display: inline-flex; gap: 9px; color: var(--accent); font-size: .85rem; }
+@media (max-width: 760px) {
+  .project-detail { padding-top: 45px; padding-bottom: 70px; }
+  .project-crumb { margin-bottom: 28px; }
+  .project-facts { grid-template-columns: 1fr; gap: 18px; }
+  .project-story { margin-top: 48px; }
+}
