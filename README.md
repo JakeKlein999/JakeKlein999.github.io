@@ -1,24 +1,26 @@
 # Jake Klein — Portfolio
 
-A responsive, no-build personal portfolio site hosted with GitHub Pages.
+A responsive, no-build portfolio hosted with GitHub Pages.
 
 **Live site:** https://JakeKlein999.github.io
 
-## Add your projects
+## Projects
 
-The homepage lists three projects. Each card links to a separate detail page:
+The homepage lists seven projects, each linked to its own detail page:
 
-- Edit the card title, short description, and category in `index.html`.
-- Edit the matching project story in `projects/project-one.html`, `projects/project-two.html`, or `projects/project-three.html`.
-- Replace the illustrated placeholder covers in `assets/` with your own project photos. You can keep the same filenames, or update the image paths in both `index.html` and the matching project page.
-- To add another project, copy one of the existing project pages, add a card in `index.html`, and point its link and photo to the new files.
+1. Ball balancer — `projects/project-one.html`
+2. Bipdeal — `projects/project-two.html`
+3. FTC 2025 — `projects/project-three.html`
+4. FTC 2026 — `projects/project-four.html`
+5. Pendulmn — `projects/project-five.html`
+6. 3D Printing Business — `projects/project-six.html`
+7. Other — `projects/project-seven.html`
 
-For best results, use clear JPG, PNG, or WebP photos with a landscape crop. Keep image files in `assets/` and use descriptive filenames such as `assets/robot-project.jpg`.
+## Add your project content and photos
 
-## Personalize the site
+- Edit the title, short description, and category for each card in `index.html`.
+- Edit that project's detail page to add the introduction, role, tools, timeframe, overview, process, and outcome.
+- Replace the placeholder cover in `assets/` with your own project photo. Update the image path in both `index.html` and the matching detail page if you use a different filename.
+- To add more projects, copy a detail page, add a card in `index.html`, and add a matching cover image.
 
-- Edit the intro and About section in `index.html`.
-- Update the page title and description in the `<head>` section of each page.
-- Adjust colors, layout, and typography in `styles.css` and `project-pages.css`.
-
-The site uses plain HTML, CSS, and JavaScript, so there is no build step or package installation. After pushing changes to `main`, allow a minute or two for Pages to update.
+For best results, use clear JPG, PNG, or WebP photos with a landscape crop. The site uses plain HTML, CSS, and JavaScript, so there is no build step. Changes on `main` publish through GitHub Pages.

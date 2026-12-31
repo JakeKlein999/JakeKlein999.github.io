@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d9ff91"/><stop offset="1" stop-color="#85ad43"/></linearGradient></defs>
-  <rect width="1200" height="675" fill="url(#bg)"/>
-  <circle cx="600" cy="310" r="155" fill="none" stroke="#26331a" stroke-width="3" opacity=".35"/>
-  <circle cx="600" cy="310" r="108" fill="none" stroke="#26331a" stroke-width="2" opacity=".28"/>
-  <path d="M600 130v360M420 310h360M473 183l254 254M727 183 473 437" stroke="#26331a" stroke-width="2" opacity=".22"/>
-  <text x="600" y="309" text-anchor="middle" fill="#26331a" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="7">ADD YOUR PHOTO</text>
-  <text x="600" y="355" text-anchor="middle" fill="#26331a" font-family="Arial,sans-serif" font-size="17" letter-spacing="4" opacity=".75">PROJECT 01</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#d9ff91"/><stop offset="1" stop-color="#85ad43"/></linearGradient></defs><rect width="1200" height="675" fill="url(#g)"/><circle cx="600" cy="280" r="155" fill="none" stroke="#26331a" stroke-width="4" opacity=".35"/><path d="M600 105v350M425 280h350M477 157l246 246M723 157 477 403" stroke="#26331a" stroke-width="3" opacity=".3"/><text x="600" y="520" text-anchor="middle" fill="#26331a" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="5">BALL BALANCER</text><text x="600" y="565" text-anchor="middle" fill="#26331a" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">ADD PROJECT PHOTO</text></svg>
