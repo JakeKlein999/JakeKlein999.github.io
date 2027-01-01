@@ -57,7 +57,7 @@
           <p>Beyond maintaining the ball near its target, the system can adjust that target position to guide the ball across the platform.</p>
         </div>
         <figure class="bb-media bb-demo">
-          <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Ball-balancing robot demonstration">
+          <video class="bb-lazy-video" width="1080" height="1920" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/demo-poster.jpg" aria-label="Ball-balancing robot demonstration">
             <source data-src="../assets/ball-balancer/ball-balancer-demo.mp4" type="video/mp4">
           </video>
           <figcaption>Final robot demonstration · <a href="../assets/ball-balancer/ball-balancer-demo.mp4">Open video file</a></figcaption>
@@ -91,7 +91,7 @@
             <p>I prioritized modularity so components can be redesigned, reprinted, or replaced without rebuilding the entire robot. The assembly combines 3D-printed parts, bearings, heat-set threaded inserts, and a circular acrylic platform. I positioned the overhead camera mount to keep the entire balancing surface within view.</p>
           </div>
           <figure class="bb-media bb-cad">
-            <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="CAD timelapse of the three-legged parallel manipulator">
+            <video class="bb-lazy-video" width="1080" height="1920" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cad-poster.jpg" aria-label="CAD timelapse of the three-legged parallel manipulator">
               <source data-src="../assets/ball-balancer/Cad_Timelapse_Trimmed.mp4" type="video/mp4">
             </video>
             <figcaption>CAD development of the three-legged parallel manipulator in Autodesk Fusion 360.</figcaption>
@@ -105,24 +105,13 @@
         <p class="eyebrow">03 / HARDWARE</p>
         <h2 id="electronics-title">Electronics &amp; System Integration<span class="accent-text">.</span></h2>
       </div>
-      <div class="bb-split bb-electronics-intro">
-        <div class="bb-copy">
-          <p>A Raspberry Pi 3B handles image processing, feedback control, and inverse kinematics. A 5-megapixel OV5647 camera provides visual feedback, while three high-torque digital servos independently actuate the linkages.</p>
-          <p>The electrical system starts with a 24 V supply and uses dedicated step-down regulators for the Raspberry Pi and servo motors. I designed the base to house the electrical components and routed the camera ribbon cable through the structure for a compact assembly.</p>
-        </div>
-        <div class="bb-power-card" role="img" aria-label="Power distribution diagram: 24 volt supply feeds separate regulators for the Raspberry Pi and three servos">
-          <p class="bb-figure-label">Power distribution</p>
-          <div class="bb-power-source">24 V · 10 A supply</div>
-          <div class="bb-power-branches" aria-hidden="true"><span></span><span></span></div>
-          <div class="bb-power-loads">
-            <div><strong>5 V regulator</strong><span>Raspberry Pi 3B</span></div>
-            <div><strong>6 V · 10 A regulator</strong><span>3 × DS3218 servos</span></div>
-          </div>
-        </div>
+      <div class="bb-copy bb-electronics-intro">
+        <p>A Raspberry Pi 3B handles image processing, feedback control, and inverse kinematics. A 5-megapixel OV5647 camera provides visual feedback, while three high-torque digital servos independently actuate the linkages.</p>
+        <p>The electrical system starts with a 24 V supply and uses dedicated step-down regulators for the Raspberry Pi and servo motors. I designed the base to house the electrical components and routed the camera ribbon cable through the structure for a compact assembly.</p>
       </div>
       <div class="bb-electronics-media">
         <figure class="bb-media bb-wiring-video">
-          <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Physical implementation of the robot electrical system">
+          <video class="bb-lazy-video" width="1080" height="1920" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/wiring-poster.jpg" aria-label="Physical implementation of the robot electrical system">
             <source data-src="../assets/ball-balancer/Real_Wiring.mp4" type="video/mp4">
           </video>
           <figcaption>Physical implementation of the robot's electrical system.</figcaption>
@@ -160,7 +149,7 @@
         </div>
         <div class="bb-vision-grid">
           <figure class="bb-media bb-vision-video">
-            <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="OpenCV ball tracking visualization">
+            <video class="bb-lazy-video" width="1080" height="1920" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/vision-poster.jpg" aria-label="OpenCV ball tracking visualization">
               <source data-src="../assets/ball-balancer/Open_CV.mp4" type="video/mp4">
             </video>
             <figcaption>Real-time OpenCV visualization of the ball detection algorithm · <a href="../assets/ball-balancer/Open_CV.mp4">Open video file</a></figcaption>
@@ -233,7 +222,7 @@
           </div>
         </div>
         <figure class="bb-media bb-math-video">
-          <video class="bb-lazy-video" controls muted playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Handwritten derivation of the inverse kinematics equations">
+          <video class="bb-lazy-video" width="2732" height="2048" controls muted playsinline preload="none" poster="../assets/ball-balancer/math-poster.jpg" aria-label="Handwritten derivation of the inverse kinematics equations">
             <source data-src="../assets/ball-balancer/Math_Trimmed.mp4" type="video/mp4">
           </video>
           <figcaption>Handwritten derivation of the inverse kinematics equations used to control the platform's orientation.</figcaption>

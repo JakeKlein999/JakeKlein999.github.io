@@ -55,7 +55,7 @@
 .bb-copy p:last-child, .bb-results p:last-child { margin-bottom: 0; }
 .bb-copy code { color: #ffad7c; font: .78rem var(--mono); white-space: nowrap; }
 .bb-media { min-width: 0; margin: 0; }
-.bb-media video { width: 100%; height: auto; display: block; aspect-ratio: auto 16 / 9; border: 1px solid var(--line); border-radius: 4px; background: #080808; object-fit: contain; }
+.bb-media video { width: auto; height: auto; max-width: 100%; max-height: 620px; display: block; margin-inline: auto; aspect-ratio: auto; border: 1px solid var(--line); border-radius: 4px; background: #080808; object-fit: contain; }
 .bb-media figcaption a { color: var(--accent); }
 .bb-media figcaption a:hover, .bb-back a:hover { color: #ffad7c; }
 .bb-architecture { margin: 66px 0 0; padding: 26px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
@@ -66,20 +66,8 @@
 .bb-flow-index { color: var(--accent); font: .55rem var(--mono); }
 .bb-loop-note { margin: 22px 0 0; color: var(--muted); font-size: .73rem; line-height: 1.7; }
 .bb-loop-note span { margin-right: 8px; color: var(--accent); font-size: 1.1rem; }
-.bb-diagram-card, .bb-power-card, .bb-spec-card, .bb-equation-card, .bb-math-card { min-width: 0; padding: 25px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
-.bb-kinematic-sketch { width: 100%; height: auto; display: block; color: #d4d0cd; }
-.bb-kinematic-sketch text, .bb-math-figure text { fill: currentColor; font: 12px var(--mono); }
-.bb-electronics-intro { margin-bottom: 44px; }
-.bb-power-card { text-align: center; }
-.bb-power-source { width: fit-content; margin: 0 auto; padding: 12px 17px; border: 1px solid #ff782e99; border-radius: 3px; background: #ff782e12; color: #ffad7c; font: .78rem var(--mono); }
-.bb-power-branches { width: 66%; height: 38px; position: relative; margin: 0 auto; border-top: 1px solid #ff782e77; }
-.bb-power-branches::before { width: 1px; height: 19px; position: absolute; top: -1px; left: 50%; background: #ff782e77; content: ""; }
-.bb-power-branches span { width: 1px; height: 19px; position: absolute; top: 18px; background: #ff782e77; }
-.bb-power-branches span:first-child { left: 0; }.bb-power-branches span:last-child { right: 0; }
-.bb-power-loads { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.bb-power-loads div { display: flex; flex-direction: column; gap: 7px; padding: 12px 8px; border: 1px solid var(--line); border-radius: 3px; }
-.bb-power-loads strong { color: #f3f0ed; font: 600 .68rem var(--mono); }
-.bb-power-loads span { color: var(--muted); font-size: .68rem; }
+.bb-spec-card, .bb-equation-card, .bb-math-card { min-width: 0; padding: 25px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
+.bb-electronics-intro { max-width: 800px; margin-bottom: 38px; }
 .bb-electronics-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 28px; margin-bottom: 28px; }
 .bb-hardware-grid { max-width: 760px; margin: 0 auto; }
 .bb-math-video { max-width: 920px; margin: 34px auto 0; }
@@ -115,9 +103,6 @@
 .bb-symbols strong { display: inline-block; min-width: 48px; color: #ffad7c; font: 500 .78rem var(--mono); }
 .bb-math-divider { height: 1px; margin: 24px 0; background: var(--line); }
 .bb-math-caption { margin: 0; color: var(--muted); font-size: .7rem; line-height: 1.6; }
-.bb-math-figure { margin: 34px 0 0; padding: 25px; border: 1px solid var(--line); border-radius: 4px; background: #11100f; }
-.bb-math-figure svg { width: min(100%, 760px); height: auto; display: block; margin: 0 auto; color: #d4d0cd; }
-.bb-math-figure svg path:nth-of-type(2) { stroke: var(--accent); }
 .bb-results { max-width: 820px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 36px; }
 .bb-results p:first-child { grid-column: 1 / -1; color: var(--text); font-size: 1rem; }
 .bb-results p { font-size: .84rem; }
@@ -167,11 +152,8 @@
 }
 @media (max-width: 460px) {
   .bb-hero-image figcaption { font-size: .64rem; }
-  .bb-diagram-card, .bb-power-card, .bb-spec-card, .bb-equation-card, .bb-math-card, .bb-math-figure { padding: 17px; }
-  .bb-power-loads { gap: 8px; }
-  .bb-power-loads strong, .bb-power-loads span { font-size: .6rem; }
+  .bb-spec-card, .bb-equation-card, .bb-math-card { padding: 17px; }
   .bb-flow li { padding: 10px; font-size: .69rem; }
   .bb-skills-grid { grid-template-columns: 1fr; }
   .bb-equation { font-size: 1rem; }
-  .bb-math-figure text { font-size: 10px; }
 }
