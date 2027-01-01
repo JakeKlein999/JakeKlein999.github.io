@@ -90,23 +90,11 @@
             <p>Each leg uses a DS3218 digital servo connected to the platform by a linkage. The three legs are arranged symmetrically, with attachment points 120 degrees apart.</p>
             <p>I prioritized modularity so components can be redesigned, reprinted, or replaced without rebuilding the entire robot. The assembly combines 3D-printed parts, bearings, heat-set threaded inserts, and a circular acrylic platform. I positioned the overhead camera mount to keep the entire balancing surface within view.</p>
           </div>
-          <figure class="bb-diagram-card">
-            <svg class="bb-kinematic-sketch" viewBox="0 0 520 360" role="img" aria-labelledby="tripod-title tripod-desc">
-              <title id="tripod-title">Three-legged platform layout</title>
-              <desc id="tripod-desc">A top-view schematic showing three evenly spaced platform joints, each connected to a servo leg at 120-degree intervals.</desc>
-              <circle cx="260" cy="170" r="108" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 7"/>
-              <circle cx="260" cy="170" r="76" fill="#ff782e18" stroke="#ff782e" stroke-width="3"/>
-              <path d="M260 170 L260 62 M260 170 L353 224 M260 170 L167 224" stroke="#ff782e" stroke-width="2" stroke-dasharray="5 6"/>
-              <path d="M260 62 L260 21 M353 224 L389 245 M167 224 L131 245" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-              <circle cx="260" cy="62" r="7" fill="#ff782e"/><circle cx="353" cy="224" r="7" fill="#ff782e"/><circle cx="167" cy="224" r="7" fill="#ff782e"/>
-              <rect x="241" y="12" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e"/>
-              <rect x="380" y="236" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e" transform="rotate(30 399 246)"/>
-              <rect x="102" y="236" width="38" height="20" rx="4" fill="#24211f" stroke="#aaa39e" transform="rotate(-30 121 246)"/>
-              <circle cx="260" cy="170" r="5" fill="#f3f0ed"/>
-              <text x="260" y="292" text-anchor="middle">120° symmetry · conceptual top view</text>
-              <text x="260" y="315" text-anchor="middle">3 servo-driven linkages support the platform</text>
-            </svg>
-            <figcaption>Conceptual layout of the three independently actuated legs, arranged at 120-degree intervals.</figcaption>
+          <figure class="bb-media bb-cad">
+            <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="CAD timelapse of the three-legged parallel manipulator">
+              <source data-src="../assets/ball-balancer/Cad_Timelapse_Trimmed.mp4" type="video/mp4">
+            </video>
+            <figcaption>CAD development of the three-legged parallel manipulator in Autodesk Fusion 360.</figcaption>
           </figure>
         </div>
       </div>
@@ -132,13 +120,21 @@
           </div>
         </div>
       </div>
-      <div class="bb-hardware-grid">
+      <div class="bb-electronics-media">
+        <figure class="bb-media bb-wiring-video">
+          <video class="bb-lazy-video" autoplay muted loop playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Physical implementation of the robot electrical system">
+            <source data-src="../assets/ball-balancer/Real_Wiring.mp4" type="video/mp4">
+          </video>
+          <figcaption>Physical implementation of the robot's electrical system.</figcaption>
+        </figure>
         <figure class="bb-media bb-wiring">
           <a href="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" target="_blank" rel="noopener" aria-label="Open wiring diagram at full size">
             <img src="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" alt="Wiring diagram showing the ball-balancing platform's power distribution and component connections" width="1584" height="1052" loading="lazy">
           </a>
           <figcaption>Wiring diagram illustrating power distribution and component connections · <a href="../assets/ball-balancer/Platform_Wiring_Diagram.jpg" target="_blank" rel="noopener">Enlarge diagram ↗</a></figcaption>
         </figure>
+      </div>
+      <div class="bb-hardware-grid">
         <div class="bb-spec-card">
           <p class="bb-figure-label">Hardware specifications</p>
           <table class="bb-specs">
@@ -236,22 +232,11 @@
             <p class="bb-math-caption">Desired platform normal and height become three actuator angles.</p>
           </div>
         </div>
-        <figure class="bb-math-figure">
-          <svg viewBox="0 0 760 260" role="img" aria-labelledby="vector-title vector-desc">
-            <title id="vector-title">Platform point transformation by a rotation matrix</title>
-            <desc id="vector-desc">A platform attachment point vector is rotated and translated to a new position, then connected to a servo linkage.</desc>
-            <path d="M100 165 L280 165 L280 50 Z" fill="none" stroke="#f3f0ed66" stroke-width="2"/>
-            <path d="M100 165 L280 50" stroke="#ff782e" stroke-width="3"/>
-            <path d="M280 50 L540 80 L540 205 Z" fill="#ff782e12" stroke="#ff782e" stroke-width="2"/>
-            <path d="M100 165 C260 210 375 208 540 205" fill="none" stroke="#aaa39e" stroke-width="2" stroke-dasharray="7 7"/>
-            <path d="M540 205 L630 225" stroke="#f3f0ed" stroke-width="5" stroke-linecap="round"/>
-            <circle cx="100" cy="165" r="7" fill="#ff782e"/><circle cx="540" cy="205" r="7" fill="#ff782e"/>
-            <text x="102" y="145">pᵢ</text><text x="542" y="185">p′ᵢ</text>
-            <text x="190" y="105" fill="#ff782e">R</text><text x="335" y="230">t</text>
-            <text x="630" y="248" text-anchor="middle">linkage</text>
-            <text x="380" y="28" text-anchor="middle">Rotate and translate each platform joint, then solve its leg geometry</text>
-          </svg>
-          <figcaption>Conceptual view of the point transformation used in the inverse-kinematics calculation.</figcaption>
+        <figure class="bb-media bb-math-video">
+          <video class="bb-lazy-video" controls muted playsinline preload="none" poster="../assets/ball-balancer/cover.png" aria-label="Handwritten derivation of the inverse kinematics equations">
+            <source data-src="../assets/ball-balancer/Math_Trimmed.mp4" type="video/mp4">
+          </video>
+          <figcaption>Handwritten derivation of the inverse kinematics equations used to control the platform's orientation.</figcaption>
         </figure>
       </div>
     </section>
